@@ -235,6 +235,21 @@
   found: '2026-11-15'
   start: '2027-03-04'
   end: '2027-03-04'
+- title: 3rd Workshop on Ecology, Environment, and Natural Language Processing
+  year: 2027
+  type: Workshop
+  submission_type: Paper
+  deadline: '2027-01-12 23:59:59'
+  timezone: AoE
+  place: Macau, China
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/3rd-workshop-ecology-environment-and-natural-language-processing
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/3rd-workshop-ecology-environment-and-natural-language-processing
+  found: '2026-12-01'
+  start: '2027-05-13'
+  end: '2027-05-13'
 - title: 26th Nordic Conference on Computational Linguistics, Copenhagen, May 25–28, 2027
   year: 2027
   type: Conference
