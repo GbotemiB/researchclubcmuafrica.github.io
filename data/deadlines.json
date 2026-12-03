@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T20:16:32Z",
+  "updated_at": "2026-12-03T01:26:21Z",
   "sources": [
     {
       "label": "Papers with Code AI deadlines",
@@ -2657,7 +2657,7 @@
       "event_dates": "To be announced",
       "event_end": null,
       "location": "Atlanta, Georgia, United States",
-      "link": "theagenticweb.ai",
+      "link": "https://projectnanda.org/workshops/neurips26/",
       "africa": false,
       "source": "OpenReview",
       "type": "Workshop",
@@ -10615,37 +10615,6 @@
       "africa": false,
       "source": "Python Deadlines",
       "type": "Community talk",
-      "parent": null,
-      "check_date": false,
-      "recurring": null,
-      "note": null
-    },
-    {
-      "id": "eaamo2027",
-      "name": "EAAMO 2027",
-      "year": 2027,
-      "full_name": "Sixth ACM Conference on Equity and Access in Algorithms, Mechanisms, and Optimization",
-      "submission_type": "Paper",
-      "deadline_utc": null,
-      "deadline_timezone": null,
-      "abstract_deadline_utc": null,
-      "deadline_source": "Expected from last edition",
-      "openreview_deadline_utc": null,
-      "openreview_link": null,
-      "upcoming": true,
-      "expected_deadline_utc": "2027-05-09T13:00:00Z",
-      "last_deadline_utc": "2026-05-09T13:00:00Z",
-      "last_edition": "EAAMO 2026",
-      "fields": [
-        "Fairness"
-      ],
-      "event_dates": "To be announced",
-      "event_end": null,
-      "location": "To be announced",
-      "link": "https://conference.eaamo.org/",
-      "africa": false,
-      "source": "OpenReview",
-      "type": "Conference",
       "parent": null,
       "check_date": false,
       "recurring": null,

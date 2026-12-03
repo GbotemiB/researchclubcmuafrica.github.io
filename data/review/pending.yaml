@@ -385,6 +385,21 @@
   found: '2026-11-15'
   start: '2027-06-01'
   end: '2027-06-05'
+- title: LangCode 2027 Shared Tasks on Multilingual Code Generation and Adversarial Prompt Detection @ NAACL 2027
+  year: 2027
+  type: Workshop
+  submission_type: Shared task participation
+  deadline: '2027-01-24 23:59:59'
+  timezone: AoE
+  place: San Francisco, United States
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/call-participation-langcode-2027-shared-tasks-multilingual-code-generation-and-adversarial
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/call-participation-langcode-2027-shared-tasks-multilingual-code-generation-and-adversarial
+  found: '2026-12-03'
+  start: '2027-06-01'
+  end: '2027-06-05'
 - title: 'SemEval-2027 Task 6: MMCultureQA'
   year: 2027
   type: Workshop
