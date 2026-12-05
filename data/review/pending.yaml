@@ -10,21 +10,6 @@
 # official website, and check the deadline: the portal gives only a date, so the
 # deadline is set to 23:59 AoE (Anywhere on Earth). Fix the time and time zone if needed.
 
-- title: DACH-CSS 2027 Conference
-  year: 2027
-  type: Conference
-  submission_type: Paper
-  deadline: '2026-12-04 23:59:59'
-  timezone: AoE
-  place: Cologne, Germany
-  field:
-  - Natural Language Processing
-  link: https://www.aclweb.org/portal/content/call-abstracts-dach-css-2027-conference
-  source: ACL member portal
-  source_link: https://www.aclweb.org/portal/content/call-abstracts-dach-css-2027-conference
-  found: '2026-11-15'
-  start: '2027-04-22'
-  end: '2027-04-23'
 - title: PART Shared Task on Parameterized Argumentative Reasoning at EACL2027
   year: 2027
   type: Workshop
@@ -115,6 +100,21 @@
   found: '2026-11-28'
   start: '2027-03-13'
   end: '2027-03-13'
+- title: 14th Workshop on Argument Mining and Reasoning
+  year: 2027
+  type: Workshop
+  submission_type: Paper
+  deadline: '2026-12-15 23:59:59'
+  timezone: AoE
+  place: Athens, Greece
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/2nd-cfp-14th-workshop-argument-mining-and-reasoning
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/2nd-cfp-14th-workshop-argument-mining-and-reasoning
+  found: '2026-12-05'
+  start: '2027-03-14'
+  end: '2027-03-14'
 - title: Shared Tasks on Disinformation and Persuasion co-located with EACL 2027 at SlavicNLP Workshop
   year: 2027
   type: Workshop

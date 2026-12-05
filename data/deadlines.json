@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T03:50:09Z",
+  "updated_at": "2026-12-05T11:26:06Z",
   "sources": [
     {
       "label": "Papers with Code AI deadlines",
@@ -8705,8 +8705,8 @@
       "deadline_timezone": "AoE",
       "abstract_deadline_utc": null,
       "deadline_source": "Papers with Code",
-      "openreview_deadline_utc": null,
-      "openreview_link": null,
+      "openreview_deadline_utc": "2027-02-04T11:59:00Z",
+      "openreview_link": "https://openreview.net/group?id=chilconference.org/CHIL/2027/Conference",
       "upcoming": false,
       "expected_deadline_utc": null,
       "last_deadline_utc": null,
