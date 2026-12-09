@@ -175,6 +175,21 @@
   found: '2026-11-24'
   start: '2027-05-09'
   end: '2027-05-14'
+- title: 'Agents4DocData 2027: First Workshop on Agentic Intelligence and Grounded Reasoning over Documents and Structured Data'
+  year: 2027
+  type: Workshop
+  submission_type: Paper
+  deadline: '2027-01-05 23:59:59'
+  timezone: AoE
+  place: Macau, China
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/agents4docdata-2027-first-workshop-agentic-intelligence-and-grounded-reasoning-over
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/agents4docdata-2027-first-workshop-agentic-intelligence-and-grounded-reasoning-over
+  found: '2026-12-09'
+  start: '2027-05-13'
+  end: '2027-05-13'
 - title: SlavicNLP Workshop 2027 co-located with EACL, Athens
   year: 2027
   type: Workshop
