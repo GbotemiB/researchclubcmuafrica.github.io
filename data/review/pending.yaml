@@ -115,6 +115,21 @@
   found: '2026-12-05'
   start: '2027-03-14'
   end: '2027-03-14'
+- title: Iberian Languages Evaluation Forum 2027
+  year: 2027
+  type: Conference
+  submission_type: Paper
+  deadline: '2026-12-15 23:59:59'
+  timezone: AoE
+  place: Santiago de Compostela, Spain
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/iberian-languages-evaluation-forum-2027
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/iberian-languages-evaluation-forum-2027
+  found: '2026-12-10'
+  start: '2027-09-22'
+  end: '2027-09-22'
 - title: Shared Tasks on Disinformation and Persuasion co-located with EACL 2027 at SlavicNLP Workshop
   year: 2027
   type: Workshop
