@@ -265,6 +265,21 @@
   found: '2026-12-01'
   start: '2027-05-13'
   end: '2027-05-13'
+- title: The Workshop on Cognitive Modeling and Computational Linguistics (CMCL 2027)
+  year: 2027
+  type: Workshop
+  submission_type: Paper
+  deadline: '2027-01-15 23:59:59'
+  timezone: AoE
+  place: Macau, China
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/cfp-workshop-cognitive-modeling-and-computational-linguistics-cmcl-2027
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/cfp-workshop-cognitive-modeling-and-computational-linguistics-cmcl-2027
+  found: '2026-12-13'
+  start: '2027-05-13'
+  end: '2027-05-13'
 - title: 26th Nordic Conference on Computational Linguistics, Copenhagen, May 25–28, 2027
   year: 2027
   type: Conference
