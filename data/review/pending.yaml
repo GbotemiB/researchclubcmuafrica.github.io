@@ -10,111 +10,6 @@
 # official website, and check the deadline: the portal gives only a date, so the
 # deadline is set to 23:59 AoE (Anywhere on Earth). Fix the time and time zone if needed.
 
-- title: The 2nd Workshop on NLP for the Iranian language family
-  year: 2027
-  type: Workshop
-  submission_type: Paper
-  deadline: '2026-12-15 23:59:59'
-  timezone: AoE
-  place: Athens, Greece
-  field:
-  - Natural Language Processing
-  link: https://www.aclweb.org/portal/content/2nd-workshop-nlp-iranian-language-family
-  source: ACL member portal
-  source_link: https://www.aclweb.org/portal/content/2nd-workshop-nlp-iranian-language-family
-  found: '2026-11-15'
-  start: '2027-03-09'
-  end: '2027-03-14'
-- title: CHOMPS Workshop colocated with EACL 2027
-  year: 2027
-  type: Workshop
-  submission_type: Paper
-  deadline: '2026-12-15 23:59:59'
-  timezone: AoE
-  place: Athens, Greece
-  field:
-  - Natural Language Processing
-  link: https://www.aclweb.org/portal/content/call-papers-chomps-workshop-colocated-eacl-2027
-  source: ACL member portal
-  source_link: https://www.aclweb.org/portal/content/call-papers-chomps-workshop-colocated-eacl-2027
-  found: '2026-11-15'
-  start: '2027-03-14'
-  end: '2027-03-14'
-- title: The Fourteenth Workshop on NLP for Similar Languages, Varieties and Dialects
-  year: 2027
-  type: Workshop
-  submission_type: Paper
-  deadline: '2026-12-15 23:59:59'
-  timezone: AoE
-  place: Athens, Greece
-  field:
-  - Natural Language Processing
-  link: https://www.aclweb.org/portal/content/fourteenth-workshop-nlp-similar-languages-varieties-and-dialects
-  source: ACL member portal
-  source_link: https://www.aclweb.org/portal/content/fourteenth-workshop-nlp-similar-languages-varieties-and-dialects
-  found: '2026-11-17'
-  start: '2027-03-09'
-  end: '2027-03-14'
-- title: 8th Workshop on African Natural Language Processing (AfricaNLP 2027) at EACL 2027
-  year: 2027
-  type: Workshop
-  submission_type: Paper
-  deadline: '2026-12-15 23:59:59'
-  timezone: AoE
-  place: Athens
-  field:
-  - Natural Language Processing
-  link: https://www.aclweb.org/portal/content/8th-workshop-african-natural-language-processing-africanlp-2027-eacl-2027
-  source: ACL member portal
-  source_link: https://www.aclweb.org/portal/content/8th-workshop-african-natural-language-processing-africanlp-2027-eacl-2027
-  found: '2026-11-26'
-  start: '2027-03-09'
-  end: '2027-03-09'
-- title: The 7th International FrameNet Workshop
-  year: 2027
-  type: Workshop
-  submission_type: Paper
-  deadline: '2026-12-15 23:59:59'
-  timezone: AoE
-  place: Athens, Greece
-  field:
-  - Natural Language Processing
-  link: https://www.aclweb.org/portal/content/7th-international-framenet-workshop
-  source: ACL member portal
-  source_link: https://www.aclweb.org/portal/content/7th-international-framenet-workshop
-  found: '2026-11-28'
-  start: '2027-03-13'
-  end: '2027-03-13'
-- title: 14th Workshop on Argument Mining and Reasoning
-  year: 2027
-  type: Workshop
-  submission_type: Paper
-  deadline: '2026-12-15 23:59:59'
-  timezone: AoE
-  place: Athens, Greece
-  field:
-  - Natural Language Processing
-  link: https://www.aclweb.org/portal/content/2nd-cfp-14th-workshop-argument-mining-and-reasoning
-  source: ACL member portal
-  source_link: https://www.aclweb.org/portal/content/2nd-cfp-14th-workshop-argument-mining-and-reasoning
-  found: '2026-12-05'
-  start: '2027-03-14'
-  end: '2027-03-14'
-- title: Iberian Languages Evaluation Forum 2027
-  year: 2027
-  type: Conference
-  submission_type: Paper
-  deadline: '2026-12-15 23:59:59'
-  timezone: AoE
-  place: Santiago de Compostela, Spain
-  field:
-  - Natural Language Processing
-  link: https://www.aclweb.org/portal/content/iberian-languages-evaluation-forum-2027
-  source: ACL member portal
-  source_link: https://www.aclweb.org/portal/content/iberian-languages-evaluation-forum-2027
-  found: '2026-12-10'
-  start: '2027-09-22'
-  end: '2027-09-22'
 - title: Shared Tasks on Disinformation and Persuasion co-located with EACL 2027 at SlavicNLP Workshop
   year: 2027
   type: Workshop
@@ -130,6 +25,36 @@
   found: '2026-11-28'
   start: '2027-03-14'
   end: '2027-03-14'
+- title: The Fourteenth Workshop on NLP for Similar Languages, Varieties and Dialects
+  year: 2027
+  type: Workshop
+  submission_type: Paper
+  deadline: '2026-12-19 23:59:59'
+  timezone: AoE
+  place: Athens, Greece
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/fourteenth-workshop-nlp-similar-languages-varieties-and-dialects-0
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/fourteenth-workshop-nlp-similar-languages-varieties-and-dialects-0
+  found: '2026-12-16'
+  start: '2027-03-14'
+  end: '2027-03-14'
+- title: The 7th International FrameNet Workshop
+  year: 2027
+  type: Workshop
+  submission_type: Paper
+  deadline: '2026-12-21 23:59:59'
+  timezone: AoE
+  place: Athens, Greece
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/7th-international-framenet-workshop
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/7th-international-framenet-workshop
+  found: '2026-12-16'
+  start: '2027-03-13'
+  end: '2027-03-13'
 - title: The 1st Multidisciplinary Workshop on NLP for Democracies (MultiDems)
   year: 2027
   type: Workshop

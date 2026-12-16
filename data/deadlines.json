@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T22:30:22Z",
+  "updated_at": "2026-12-16T13:54:57Z",
   "sources": [
     {
       "label": "Papers with Code AI deadlines",
@@ -4635,38 +4635,6 @@
       "note": null
     },
     {
-      "id": "ifaamas.org/aamas/2027/workshop/emas",
-      "name": "EMAS",
-      "year": 2027,
-      "full_name": "15th International Workshop on Engineering Multi-Agent Systems",
-      "submission_type": "Workshop paper",
-      "deadline_utc": "2027-01-22T18:00:00Z",
-      "deadline_timezone": "UTC",
-      "abstract_deadline_utc": null,
-      "deadline_source": "OpenReview",
-      "openreview_deadline_utc": "2027-01-22T18:00:00Z",
-      "openreview_link": "https://openreview.net/group?id=ifaamas.org/AAMAS/2027/Workshop/EMAS",
-      "upcoming": false,
-      "expected_deadline_utc": null,
-      "last_deadline_utc": null,
-      "last_edition": null,
-      "fields": [
-        "Machine Learning",
-        "Robotics"
-      ],
-      "event_dates": "Starts May 3, 2027",
-      "event_end": "2027-05-03",
-      "location": "Hanoi, Vietnam",
-      "link": "https://emas-workshop.github.io/2027/",
-      "africa": false,
-      "source": "OpenReview",
-      "type": "Workshop",
-      "parent": "AAMAS 2027",
-      "check_date": false,
-      "recurring": null,
-      "note": null
-    },
-    {
       "id": "coling-iccl.org/coling/2027/workshop/slt-eval",
       "name": "SLT-Eval",
       "year": 2027,
@@ -4947,6 +4915,41 @@
       "source": "OpenReview",
       "type": "Workshop",
       "parent": "RSS 2027",
+      "check_date": false,
+      "recurring": null,
+      "note": null
+    },
+    {
+      "id": "iclr.cc/2027/workshop/spavle",
+      "name": "SpaVLE",
+      "year": 2027,
+      "full_name": "ICLR 2027 Workshop on Space in Vision, Language, and Embodied AI",
+      "submission_type": "Workshop paper",
+      "deadline_utc": "2027-01-26T11:59:00Z",
+      "deadline_timezone": "AoE",
+      "abstract_deadline_utc": null,
+      "deadline_source": "OpenReview",
+      "openreview_deadline_utc": "2027-01-26T11:59:00Z",
+      "openreview_link": "https://openreview.net/group?id=ICLR.cc/2027/Workshop/SpaVLE",
+      "upcoming": false,
+      "expected_deadline_utc": null,
+      "last_deadline_utc": null,
+      "last_edition": null,
+      "fields": [
+        "Machine Learning",
+        "Computer Vision",
+        "Natural Language Processing",
+        "Signal Processing",
+        "Representation Learning"
+      ],
+      "event_dates": "Starts Apr 29, 2027",
+      "event_end": "2027-04-29",
+      "location": "San Francisco, California, United States",
+      "link": "https://spavle-iclr-2027.github.io/",
+      "africa": false,
+      "source": "OpenReview",
+      "type": "Workshop",
+      "parent": "ICLR 2027",
       "check_date": false,
       "recurring": null,
       "note": null
