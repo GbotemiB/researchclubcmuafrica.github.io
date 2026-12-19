@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T09:03:34Z",
+  "updated_at": "2026-12-19T08:51:58Z",
   "sources": [
     {
       "label": "Papers with Code AI deadlines",
@@ -829,8 +829,8 @@
       "deadline_timezone": "AoE",
       "abstract_deadline_utc": null,
       "deadline_source": "Papers with Code",
-      "openreview_deadline_utc": null,
-      "openreview_link": null,
+      "openreview_deadline_utc": "2026-12-24T11:59:00Z",
+      "openreview_link": "https://openreview.net/group?id=aclweb.org/NAACL/2027/Conference",
       "upcoming": false,
       "expected_deadline_utc": null,
       "last_deadline_utc": null,
@@ -6931,37 +6931,6 @@
       "type": "Summer school",
       "parent": null,
       "check_date": true,
-      "recurring": null,
-      "note": null
-    },
-    {
-      "id": "bmvc2027",
-      "name": "BMVC 2027",
-      "year": 2027,
-      "full_name": "British Machine Vision Conference 2026",
-      "submission_type": "Paper",
-      "deadline_utc": null,
-      "deadline_timezone": null,
-      "abstract_deadline_utc": null,
-      "deadline_source": "Expected from last edition",
-      "openreview_deadline_utc": null,
-      "openreview_link": null,
-      "upcoming": true,
-      "expected_deadline_utc": "2027-05-23T13:00:00Z",
-      "last_deadline_utc": "2026-05-23T13:00:00Z",
-      "last_edition": "BMVC 2026",
-      "fields": [
-        "Computer Vision"
-      ],
-      "event_dates": "To be announced",
-      "event_end": null,
-      "location": "To be announced",
-      "link": "https://bmvc2026.bmva.org/",
-      "africa": false,
-      "source": "OpenReview",
-      "type": "Conference",
-      "parent": null,
-      "check_date": false,
       "recurring": null,
       "note": null
     },

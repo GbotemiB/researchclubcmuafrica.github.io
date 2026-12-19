@@ -10,21 +10,6 @@
 # official website, and check the deadline: the portal gives only a date, so the
 # deadline is set to 23:59 AoE (Anywhere on Earth). Fix the time and time zone if needed.
 
-- title: Shared Tasks on Disinformation and Persuasion co-located with EACL 2027 at SlavicNLP Workshop
-  year: 2027
-  type: Workshop
-  submission_type: Shared task participation
-  deadline: '2026-12-18 23:59:59'
-  timezone: AoE
-  place: Athens, Greece
-  field:
-  - Natural Language Processing
-  link: https://www.aclweb.org/portal/content/shared-tasks-disinformation-and-persuasion-co-located-eacl-2027-slavicnlp-workshop
-  source: ACL member portal
-  source_link: https://www.aclweb.org/portal/content/shared-tasks-disinformation-and-persuasion-co-located-eacl-2027-slavicnlp-workshop
-  found: '2026-11-28'
-  start: '2027-03-14'
-  end: '2027-03-14'
 - title: The Fourteenth Workshop on NLP for Similar Languages, Varieties and Dialects
   year: 2027
   type: Workshop
