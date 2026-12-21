@@ -85,6 +85,21 @@
   found: '2026-12-09'
   start: '2027-05-13'
   end: '2027-05-13'
+- title: 'ARR Commitment Call: The First Workshop on Universal Judges co-located with ACM TRUST 2027'
+  year: 2027
+  type: Workshop
+  submission_type: Paper
+  deadline: '2027-01-08 23:59:59'
+  timezone: AoE
+  place: Arlington, USA
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/arr-commitment-call-first-workshop-universal-judges-co-located-acm-trust-2027
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/arr-commitment-call-first-workshop-universal-judges-co-located-acm-trust-2027
+  found: '2026-12-21'
+  start: '2027-03-07'
+  end: '2027-03-07'
 - title: SlavicNLP Workshop 2027 co-located with EACL, Athens
   year: 2027
   type: Workshop
@@ -370,6 +385,21 @@
   found: '2026-11-19'
   start: '2027-06-01'
   end: '2027-06-01'
+- title: 20th Workshop On Building And Using Comparable Corpora
+  year: 2027
+  type: Workshop
+  submission_type: Paper
+  deadline: '2027-02-08 23:59:59'
+  timezone: AoE
+  place: Macau, China
+  field:
+  - Natural Language Processing
+  link: https://www.aclweb.org/portal/content/20th-workshop-building-and-using-comparable-corpora
+  source: ACL member portal
+  source_link: https://www.aclweb.org/portal/content/20th-workshop-building-and-using-comparable-corpora
+  found: '2026-12-21'
+  start: '2027-05-13'
+  end: '2027-05-13'
 - title: The First Workshop on What LLMs Can(not) Do
   year: 2027
   type: Workshop

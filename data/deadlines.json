@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T08:57:56Z",
+  "updated_at": "2026-12-21T09:59:44Z",
   "sources": [
     {
       "label": "Papers with Code AI deadlines",
@@ -1776,37 +1776,6 @@
       "check_date": false,
       "recurring": null,
       "note": null
-    },
-    {
-      "id": "pyd-scipyindia2026",
-      "name": "SciPy India 2026",
-      "year": 2026,
-      "full_name": "",
-      "submission_type": "Talk proposal",
-      "deadline_utc": "2026-11-01T19:00:00Z",
-      "deadline_timezone": "Asia/Kolkata",
-      "abstract_deadline_utc": null,
-      "deadline_source": "Python Deadlines",
-      "openreview_deadline_utc": null,
-      "openreview_link": null,
-      "upcoming": false,
-      "expected_deadline_utc": null,
-      "last_deadline_utc": null,
-      "last_edition": null,
-      "fields": [
-        "Scientific Python"
-      ],
-      "event_dates": "Dec 19 - 20, 2026",
-      "event_end": "2026-12-20",
-      "location": "Chennai, India",
-      "link": "https://cfp.scipy.in/scipy-india-2026/cfp",
-      "africa": false,
-      "source": "Python Deadlines",
-      "type": "Community talk",
-      "parent": null,
-      "check_date": false,
-      "recurring": null,
-      "note": "Deadline extended (first deadline was 2026-10-19)."
     },
     {
       "id": "facct-2027",
@@ -4361,7 +4330,7 @@
       "deadline_timezone": "Europe/London",
       "abstract_deadline_utc": "2026-12-20T23:59:59Z",
       "deadline_source": "Papers with Code",
-      "openreview_deadline_utc": "2026-12-20T23:59:00Z",
+      "openreview_deadline_utc": "2026-12-21T19:59:00Z",
       "openreview_link": "https://openreview.net/group?id=mathai.club/MathAI/2027/Conference",
       "upcoming": false,
       "expected_deadline_utc": null,
@@ -6899,37 +6868,6 @@
       "type": "Summer school",
       "parent": null,
       "check_date": true,
-      "recurring": null,
-      "note": null
-    },
-    {
-      "id": "arabicnlp2027",
-      "name": "ArabicNLP 2027",
-      "year": 2027,
-      "full_name": "The Fourth Arabic Natural Language Processing Conference",
-      "submission_type": "Paper",
-      "deadline_utc": null,
-      "deadline_timezone": null,
-      "abstract_deadline_utc": null,
-      "deadline_source": "Expected from last edition",
-      "openreview_deadline_utc": null,
-      "openreview_link": null,
-      "upcoming": true,
-      "expected_deadline_utc": "2027-06-19T12:00:00Z",
-      "last_deadline_utc": "2026-06-19T12:00:00Z",
-      "last_edition": "ArabicNLP 2026",
-      "fields": [
-        "Natural Language Processing"
-      ],
-      "event_dates": "To be announced",
-      "event_end": null,
-      "location": "To be announced",
-      "link": "https://arabicnlp2026.sigarab.org",
-      "africa": false,
-      "source": "OpenReview",
-      "type": "Conference",
-      "parent": null,
-      "check_date": false,
       "recurring": null,
       "note": null
     },
