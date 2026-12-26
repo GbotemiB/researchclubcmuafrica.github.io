@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:46:20Z",
+  "updated_at": "2026-12-26T09:20:22Z",
   "sources": [
     {
       "label": "Papers with Code AI deadlines",
@@ -3963,6 +3963,37 @@
       "event_end": "2027-05-13",
       "location": "Macau, China",
       "link": "https://bilinglm.github.io/",
+      "africa": false,
+      "source": "OpenReview",
+      "type": "Workshop",
+      "parent": "COLING 2027",
+      "check_date": false,
+      "recurring": null,
+      "note": null
+    },
+    {
+      "id": "coling-iccl.org/coling/2027/workshop/trustnlp",
+      "name": "TrustNLP",
+      "year": 2027,
+      "full_name": "Seventh Workshop on Trustworthy Natural Language Processing at COLING",
+      "submission_type": "Workshop paper",
+      "deadline_utc": "2027-01-06T12:00:00Z",
+      "deadline_timezone": "UTC",
+      "abstract_deadline_utc": null,
+      "deadline_source": "OpenReview",
+      "openreview_deadline_utc": "2027-01-06T12:00:00Z",
+      "openreview_link": "https://openreview.net/group?id=coling-iccl.org/COLING/2027/Workshop/TrustNLP",
+      "upcoming": false,
+      "expected_deadline_utc": null,
+      "last_deadline_utc": null,
+      "last_edition": null,
+      "fields": [
+        "Natural Language Processing"
+      ],
+      "event_dates": "Starts May 9, 2027",
+      "event_end": "2027-05-09",
+      "location": "Macau, China",
+      "link": "https://trustnlpworkshop.github.io/",
       "africa": false,
       "source": "OpenReview",
       "type": "Workshop",
