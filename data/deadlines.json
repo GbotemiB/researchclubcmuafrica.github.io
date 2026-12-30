@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:20:16Z",
+  "updated_at": "2026-12-30T10:11:05Z",
   "sources": [
     {
       "label": "Papers with Code AI deadlines",
@@ -5304,7 +5304,7 @@
       "deadline_timezone": "Europe/London",
       "abstract_deadline_utc": "2026-12-20T23:59:59Z",
       "deadline_source": "Papers with Code",
-      "openreview_deadline_utc": "2026-12-29T23:59:00Z",
+      "openreview_deadline_utc": "2026-12-31T22:00:00Z",
       "openreview_link": "https://openreview.net/group?id=mathai.club/MathAI/2027/Conference",
       "upcoming": false,
       "expected_deadline_utc": null,
